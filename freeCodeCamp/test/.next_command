@@ -63,3 +63,25 @@ find -name background.jpg
 rm ./images/background.jpg
 rmdir images/
 ls --color=auto
+find -name assets
+cd client/
+cd assets/
+mkdir icons
+cd ..
+cd ..
+mkdir icons ./client/assets
+mkdir ./client/assets icons
+cd client/
+cd assets/
+rmdir icons
+cd ..
+cd ..
+mkdir ./client/assets icons
+find -name icons/
+find -name icons
+ls --color=auto
+cd icons/
+ls --color=auto
+cd ..
+rmdir icons
+mkdir ./client/assets/icons
